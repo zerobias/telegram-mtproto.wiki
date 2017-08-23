@@ -1,1 +1,3 @@
 **Basics**
+**FAQs**
+- [FAQ](FAQ)

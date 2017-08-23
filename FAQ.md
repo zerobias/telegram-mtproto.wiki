@@ -17,13 +17,13 @@ For example let's take this method
 channels.getFullChannel#8736a09 channel:InputChannel = messages.ChatFull;
 ```
 
-We need to specify `InputChannel` object here, which looks like this
+You need to specify `InputChannel` object here, which looks like this
 ```tl
 inputChannelEmpty#ee8c1e86 = InputChannel;
 inputChannel#afeb712e channel_id:int access_hash:long = InputChannel;
 ```
 
-This is how it will looks in JavaScript:
+This is how it will look in JavaScript:
 
 ```js
 const myChannel = {
@@ -36,7 +36,7 @@ client('channels.getFullChannel', { channel: myChannel })
   .then(console.log)
 ```
 
-Notice that if we want to send `inputChannelEmpty` you don't need to specify `channel` property at all
+Notice that if you want to send `inputChannelEmpty` you don't need to specify `channel` property at all
 
 ```js
 client('channels.getFullChannel', {  })

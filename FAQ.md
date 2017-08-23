@@ -3,6 +3,13 @@
 * API requests
   * How to send objects
 * Storage
-
 * Authorization
-  * Handle Two Factor Authorization
+  * How to handle Two Factor Authorization
+
+## API requests
+### How to send objects
+
+## Storage
+
+## Authorization
+### How to handle Two Factor Authorization

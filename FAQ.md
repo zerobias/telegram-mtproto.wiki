@@ -7,7 +7,9 @@
   * [How to handle Two Factor Authorization](#how-to-handle-two-factor-authorization)
 
 ## API requests
+
 ### How to send objects
+
 When making API calls simple types like integers and strings can be passed as native javascript types, but to send objects you need to specify corresponding type name in `_` field.
 
 For example let's take this method
@@ -36,7 +38,7 @@ client('channels.getFullChannel', { channel: myChannel })
 
 Notice that if we want to send `inputChannelEmpty` you don't need to specify `channel` property at all
 
-```
+```js
 client('channels.getFullChannel', {  })
   .then(console.log)
 ```
@@ -44,5 +46,7 @@ client('channels.getFullChannel', {  })
 
 ## Storage
 
+
 ## Authorization
+
 ### How to handle Two Factor Authorization

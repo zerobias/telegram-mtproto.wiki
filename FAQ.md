@@ -8,6 +8,17 @@
 
 ## API requests
 ### How to send objects
+When making API calls simple types like integers and strings can be passed as native javascript types, but to send objects you need to specify corresponding type name in `_` field like this
+```js
+const myChannel = {
+  _: 'inputChannel',
+  channel_id: 123,
+  access_hash: '...'
+};
+
+client('channels.getFullChannel', { channel: myChannel })
+  .then(console.log)
+```
 
 ## Storage
 

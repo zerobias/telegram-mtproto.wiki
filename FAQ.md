@@ -1,6 +1,6 @@
 # FAQs
 
-* API requests
+* [API requests](#api-requests)
   * How to send objects
 * Storage
 * Authorization

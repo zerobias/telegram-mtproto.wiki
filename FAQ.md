@@ -52,6 +52,6 @@ client('channels.getFullChannel', {  })
 
 ### How to obtain your API key
 
-You can get your API key here my.telegram.org
+You can get your API key [here](my.telegram.org)
 
 ### How to handle Two Factor Authorization

@@ -4,6 +4,7 @@
   * [How to send objects](#how-to-send-objects)
 * [Storage](#storage)
 * [Authorization](#authorization)
+  * [How to obtain your API key](#how-to-obtain-your-api-key)
   * [How to handle Two Factor Authorization](#how-to-handle-two-factor-authorization)
 
 ## API requests
@@ -48,5 +49,9 @@ client('channels.getFullChannel', {  })
 
 
 ## Authorization
+
+### How to obtain your API key
+
+You can get your API key here my.telegram.org
 
 ### How to handle Two Factor Authorization
